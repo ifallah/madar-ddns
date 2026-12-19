@@ -1,0 +1,958 @@
+{
+  "cfEmail": [
+    "6102 · Invalid Cloudflare account email.",
+    "6102 · صيغة بريد حساب Cloudflare غير صحيحة.",
+    "6102 · Adresse e-mail Cloudflare invalide."
+  ],
+  "cfKey": [
+    "6103 · Invalid Global API Key format. Copy the Global API Key, not an API token.",
+    "6103 · صيغة المفتاح غير صحيحة. انسخ Global API Key من حسابك، وليس API Token.",
+    "6103 · Format de clé incorrect. Utilisez la clé API globale, pas un jeton."
+  ],
+  "cfBoth": [
+    "6102 / 6103 · Invalid email and Global API Key formats.",
+    "6102 / 6103 · تحقّق من صيغة البريد والمفتاح العام معًا.",
+    "6102 / 6103 · E-mail et clé globale invalides."
+  ],
+  "cfHeaders": [
+    "6003 · Invalid request headers. Check the email and Global API Key.",
+    "6003 · بيانات المصادقة غير مقبولة. راجع البريد والمفتاح العام.",
+    "6003 · En-têtes invalides. Vérifiez votre e-mail et la clé globale."
+  ],
+  "cfOffline": [
+    "Cannot reach Cloudflare. Try again.",
+    "تعذّر الاتصال بـ Cloudflare. حاول مجددًا.",
+    "Cloudflare est inaccessible. Réessayez."
+  ],
+  "setup": ["Create your password", "أنشئ كلمة المرور", "Créer un mot de passe"],
+  "login": ["Sign in", "تسجيل الدخول", "Connexion"],
+  "welcome": ["Welcome back", "مرحبًا بعودتك", "Bon retour"],
+  "headline": [
+    "Your domains in one place",
+    "نطاقاتك في مكان واحد",
+    "Tous vos domaines au même endroit"
+  ],
+  "pitch": [
+    "Keep Cloudflare DNS in sync with your public IP.",
+    "حدّث سجلات Cloudflare تلقائيًا عند تغيّر عنوانك العام.",
+    "Synchronisez Cloudflare DNS avec votre IP publique."
+  ],
+  "first": [
+    "Choose a password and confirm it to set up your dashboard.",
+    "اختر كلمة مرور وأكّدها لإعداد اللوحة.",
+    "Choisissez et confirmez votre mot de passe."
+  ],
+  "password": ["Password", "كلمة المرور", "Mot de passe"],
+  "repeat": ["Confirm password", "تأكيد كلمة المرور", "Confirmer le mot de passe"],
+  "start": ["Open dashboard", "فتح اللوحة", "Ouvrir le tableau de bord"],
+  "out": ["Sign out", "خروج", "Déconnexion"],
+  "domains": ["Domains", "النطاقات", "Domaines"],
+  "logs": ["Activity", "النشاط", "Activité"],
+  "public": ["PUBLIC IPv4", "عنوان IPv4 العام", "IPv4 PUBLIQUE"],
+  "checked": ["Last check", "آخر فحص", "Dernière vérification"],
+  "total": ["Total domains", "كل النطاقات", "Domaines"],
+  "healthy": ["In sync", "متزامنة", "Synchronisés"],
+  "errors": ["Needs attention", "تحتاج مراجعة", "À vérifier"],
+  "add": ["Add domain", "إضافة نطاق", "Ajouter un domaine"],
+  "check": ["Check now", "فحص الآن", "Vérifier"],
+  "all": ["Check all", "فحص الكل", "Tout vérifier"],
+  "edit": ["Edit", "تعديل", "Modifier"],
+  "modify": ["Edit domain", "تعديل النطاق", "Modifier le domaine"],
+  "pause": ["Pause", "إيقاف مؤقت", "Suspendre"],
+  "resume": ["Resume", "استئناف", "Reprendre"],
+  "paused": ["Paused", "متوقف مؤقتًا", "En pause"],
+  "next": ["Next check", "الفحص التالي", "Prochain contrôle"],
+  "wait": ["Pending", "بانتظار الفحص", "En attente"],
+  "busy": ["Checking…", "جارٍ الفحص…", "Vérification…"],
+  "empty": ["Connect your first domain", "أضف نطاقك الأول", "Ajoutez votre premier domaine"],
+  "nologs": ["No activity yet", "لا يوجد نشاط بعد", "Aucune activité"],
+  "name": ["Domain or subdomain", "النطاق أو النطاق الفرعي", "Domaine ou sous-domaine"],
+  "freq": ["Check every", "الفحص كل", "Vérifier toutes les"],
+  "min": ["minutes", "دقائق", "minutes"],
+  "hr": ["hours", "ساعات", "heures"],
+  "day": ["days", "أيام", "jours"],
+  "mode": ["Update policy", "سياسة التحديث", "Mode de mise à jour"],
+  "change": ["Only when IP changes", "عند تغيّر العنوان فقط", "Si l’IP change"],
+  "always": [
+    "Every check, even if unchanged",
+    "مع كل فحص حتى لو لم يتغيّر العنوان",
+    "À chaque contrôle, même sans changement"
+  ],
+  "note": [
+    "Saving starts a check for active domains. Missing A records are created without a proxy and publish the selected IP.",
+    "يبدأ فحص النطاق النشط عند الحفظ. يُنشأ سجل A المفقود دون بروكسي وينشر العنوان المختار.",
+    "Contrôle après sauvegarde. Les enregistrements manquants publient l’IP choisie sans proxy."
+  ],
+  "save": ["Save", "حفظ", "Enregistrer"],
+  "cancel": ["Cancel", "إلغاء", "Annuler"],
+  "remove": ["Remove", "حذف", "Supprimer"],
+  "confirm": [
+    "Remove from Madar? Cloudflare records will stay unchanged.",
+    "حذف من مدار؟ ستبقى سجلات Cloudflare كما هي.",
+    "Supprimer de Madar ? Les enregistrements Cloudflare seront conservés."
+  ],
+  "saved": ["Saved", "تم الحفظ", "Enregistré"],
+  "wrong": ["Incorrect password", "كلمة المرور غير صحيحة", "Mot de passe incorrect"],
+  "mismatch": [
+    "Passwords do not match",
+    "كلمتا المرور غير متطابقتين",
+    "Les mots de passe diffèrent"
+  ],
+  "short": ["Enter a password.", "أدخل كلمة مرور.", "Entrez un mot de passe."],
+  "already": [
+    "Password already set. Reload the page.",
+    "تم إعداد كلمة المرور. أعد تحميل الصفحة.",
+    "Mot de passe déjà créé. Actualisez la page."
+  ],
+  "limited": [
+    "Too many attempts. Wait five minutes.",
+    "محاولات كثيرة. انتظر خمس دقائق.",
+    "Trop de tentatives. Attendez cinq minutes."
+  ],
+  "origin": ["Cloudflare A record", "سجل A في Cloudflare", "Enregistrement A Cloudflare"],
+  "invalid": [
+    "Check the input and try again.",
+    "راجع البيانات وحاول مجددًا.",
+    "Vérifiez les données et réessayez."
+  ],
+  "intervalError": [
+    "Choose 1 minute to 365 days.",
+    "اختر من دقيقة إلى 365 يومًا.",
+    "Choisissez entre 1 minute et 365 jours."
+  ],
+  "duplicate": ["This domain is already listed.", "النطاق مضاف مسبقًا.", "Ce domaine existe déjà."],
+  "network": [
+    "Connection lost. Retrying…",
+    "انقطع الاتصال. جارٍ إعادة المحاولة…",
+    "Connexion perdue. Nouvelle tentative…"
+  ],
+  "اكتب اسم النطاق فقط دون رابط أو مسار": [
+    "Enter the DNS name without a URL or path.",
+    "اكتب اسم النطاق فقط دون رابط أو مسار",
+    "Entrez le nom sans URL ni chemin."
+  ],
+  "تحقّق من اسم النطاق": ["Invalid domain name", "تحقّق من اسم النطاق", "Nom de domaine invalide"],
+  "تعذّر جلب العنوان العام": [
+    "Public IP unavailable",
+    "تعذّر جلب العنوان العام",
+    "IP publique indisponible"
+  ],
+  "تم بلوغ حد الطلبات لدى Cloudflare. ستتم المحاولة في الموعد التالي": [
+    "Cloudflare rate limit reached. Retrying next cycle.",
+    "تم بلوغ حد الطلبات لدى Cloudflare. ستتم المحاولة في الموعد التالي",
+    "Limite Cloudflare atteinte. Nouvel essai au prochain cycle."
+  ],
+  "رفض Cloudflare الطلب": [
+    "Cloudflare rejected the request",
+    "رفض Cloudflare الطلب",
+    "Requête refusée par Cloudflare"
+  ],
+  "منطقة Cloudflare غير نشطة أو غير فريدة": [
+    "Inactive or ambiguous zone",
+    "منطقة Cloudflare غير نشطة أو غير فريدة",
+    "Zone inactive ou ambiguë"
+  ],
+  "يوجد أكثر من سجل A. أُوقف التعديل لحمايتها": [
+    "Multiple A records. No changes made.",
+    "يوجد أكثر من سجل A. أُوقف التعديل لحمايتها",
+    "Plusieurs enregistrements A. Aucune modification."
+  ],
+  "يوجد سجل CNAME بنفس الاسم. لم يتم تغييره": [
+    "CNAME conflict · review needed",
+    "تعارض CNAME · يتطلب المراجعة",
+    "Conflit CNAME · à examiner"
+  ],
+  "السجل المسترجع غير مطابق": [
+    "Unexpected DNS record",
+    "السجل المسترجع غير مطابق",
+    "Enregistrement inattendu"
+  ],
+  "العنوان مطابق": ["IP unchanged", "العنوان مطابق", "IP inchangée"],
+  "تعذّر تأكيد التحديث": [
+    "Update not confirmed",
+    "تعذّر تأكيد التحديث",
+    "Mise à jour non confirmée"
+  ],
+  "تم تحديث السجل": ["A record updated", "تم تحديث السجل", "Enregistrement A modifié"],
+  "تم إنشاء سجل A": ["A record created", "تم إنشاء سجل A", "Enregistrement A créé"],
+  "تعذّر الاتصال. ستتم إعادة المحاولة في الموعد التالي": [
+    "Connection failed. Retrying next cycle.",
+    "تعذّر الاتصال. ستتم إعادة المحاولة في الموعد التالي",
+    "Échec de connexion. Nouvel essai au prochain cycle."
+  ],
+  "keys": ["API keys", "مفاتيح API", "Clés API"],
+  "addkey": ["Add API key", "إضافة مفتاح API", "Ajouter une clé API"],
+  "desc": [
+    "Choose a Cloudflare account and a schedule. Madar finds the zone and creates missing A records.",
+    "اختر حساب Cloudflare والجدول. يكتشف مدار المنطقة وينشئ أي سجل A مفقود.",
+    "Choisissez un compte et une fréquence. Madar trouve la zone et crée les enregistrements A manquants."
+  ],
+  "key": ["Cloudflare account", "حساب Cloudflare", "Compte Cloudflare"],
+  "new": ["Add a new account", "إضافة حساب جديد", "Ajouter un compte"],
+  "label": ["Cloudflare email", "بريد حساب Cloudflare", "E-mail Cloudflare"],
+  "hint": [
+    "Paste a token or Global API Key. Email is only needed for a global key.",
+    "ألصق التوكن أو المفتاح العام. البريد مطلوب للمفتاح العام فقط.",
+    "Collez un jeton ou une clé globale. Seule la clé globale demande un e-mail."
+  ],
+  "nokeys": ["No saved API keys", "لا توجد مفاتيح محفوظة", "Aucune clé enregistrée"],
+  "inUse": [
+    "Reassign linked domains first.",
+    "غيّر الحساب للنطاقات المرتبطة أولًا.",
+    "Réaffectez les domaines associés."
+  ],
+  "keyFormat": [
+    "Paste the API Token or Global API Key only.",
+    "ألصق التوكن أو المفتاح العام فقط.",
+    "Collez uniquement le jeton ou la clé."
+  ],
+  "emailInvalid": [
+    "Enter your Cloudflare email.",
+    "أدخل بريد حساب Cloudflare.",
+    "Saisissez votre e-mail Cloudflare."
+  ],
+  "emailUsed": [
+    "Email already saved. Select it or replace its key.",
+    "البريد محفوظ. اختره من القائمة أو استبدل مفتاحه.",
+    "E-mail déjà enregistré. Sélectionnez-le ou remplacez sa clé."
+  ],
+  "choose": ["Select an account.", "اختر حسابًا.", "Sélectionnez un compte."],
+  "denied": [
+    "Check the account email and Global API Key.",
+    "تحقق من بريد الحساب والمفتاح العام.",
+    "Vérifiez l’e-mail et la clé globale."
+  ],
+  "zoneMissing": [
+    "Zone not found in this account.",
+    "لم يتم العثور على المنطقة في هذا الحساب.",
+    "Zone introuvable dans ce compte."
+  ],
+  "rotate": ["Replace key", "استبدال المفتاح", "Remplacer la clé"],
+  "linked": ["Linked domains", "النطاقات المرتبطة", "Domaines associés"],
+  "alias": ["Display name (optional)", "اسم مميز (اختياري)", "Nom (facultatif)"],
+  "auto": ["Auto-detect", "اكتشاف تلقائي", "Détection automatique"],
+  "discover": ["Find domains", "اكتشاف النطاقات", "Détecter les domaines"],
+  "browse": ["Browse domains", "عرض النطاقات", "Voir les domaines"],
+  "search": ["Search available zones", "ابحث في المناطق المتاحة", "Rechercher une zone"],
+  "visible": ["Visible zones", "المناطق الظاهرة", "Zones visibles"],
+  "inactive": ["Inactive", "غير نشط", "Inactif"],
+  "linkedOne": ["Already added", "مضاف مسبقًا", "Déjà ajouté"],
+  "noMatch": ["No matches", "لا نتائج", "Aucun résultat"],
+  "needEmail": [
+    "Enter the Cloudflare email for this Global API Key.",
+    "أدخل بريد حساب Cloudflare لهذا المفتاح العام.",
+    "Entrez l’e-mail associé à la clé globale."
+  ],
+  "tokenDenied": [
+    "Check the token, its expiry, IP restrictions and Zone Read permission.",
+    "راجع التوكن وصلاحيته وقيود IP وإذن Zone Read.",
+    "Vérifiez le jeton, son expiration, les restrictions IP et Zone Read."
+  ],
+  "dnsRead": [
+    "Cannot read DNS. Check the selected zone and DNS Read or Edit permissions.",
+    "تعذّرت قراءة DNS. تحقّق من المنطقة وصلاحية DNS Read أو Edit.",
+    "Lecture DNS impossible. Vérifiez la zone et les droits DNS."
+  ],
+  "dnsEdit": [
+    "Update denied. Grant DNS Edit on this zone.",
+    "رُفض التحديث. امنح صلاحية DNS Edit لهذه المنطقة.",
+    "Mise à jour refusée. Accordez DNS Edit sur cette zone."
+  ],
+  "emptyZones": [
+    "No zones visible. Check Zone Read and the selected resources.",
+    "لا تظهر أي منطقة. تحقّق من Zone Read والنطاقات المشمولة.",
+    "Aucune zone visible. Vérifiez Zone Read et les ressources."
+  ],
+  "labelUsed": [
+    "Choose a different display name.",
+    "اختر اسمًا مميزًا آخر.",
+    "Choisissez un autre nom."
+  ],
+  "readOnly": [
+    "Visibility does not guarantee DNS Edit. Select a zone or type a subdomain.",
+    "ظهور المنطقة لا يضمن إذن التعديل. اختر نطاقًا أو اكتب نطاقًا فرعيًا.",
+    "La visibilité ne garantit pas DNS Edit. Choisissez une zone ou saisissez un sous-domaine."
+  ],
+  "existing": [
+    "A record found. Saving will sync its address.",
+    "وُجد سجل A. سيُزامَن العنوان عند الحفظ.",
+    "Enregistrement A trouvé. Synchronisation à la sauvegarde."
+  ],
+  "missing": [
+    "No A record. Saving will create a DNS-only record.",
+    "سجل A مفقود. سيُنشأ دون بروكسي عند الحفظ.",
+    "A absent. Création sans proxy à la sauvegarde."
+  ],
+  "ping": ["Ping", "اختبار الاتصال", "Ping"],
+  "test": ["Run test", "ابدأ الاختبار", "Tester"],
+  "scope": [
+    "Checks DNS and tests the selected IP from this container, not from the Internet.",
+    "يتحقق من DNS ويختبر العنوان المختار من داخل الحاوية. لا يثبت الوصول من الإنترنت.",
+    "Test DNS et IP sélectionnée depuis le conteneur, pas depuis Internet."
+  ],
+  "resolution": ["DNS lookup", "نتيجة DNS", "Résolution DNS"],
+  "icmp": ["ICMP Ping", "استجابة Ping", "Ping ICMP"],
+  "tls": ["TLS connection", "اتصال TLS", "Connexion TLS"],
+  "matches": ["Matches selected IP", "يطابق العنوان المختار", "IP conforme"],
+  "different": ["IP mismatch", "العنوان مختلف", "IP différente"],
+  "absent": ["Missing A record", "سجل A مفقود", "Enregistrement A absent"],
+  "dnsFail": ["No IPv4 response", "لم يرجع DNS عنوان IPv4", "Pas de réponse IPv4"],
+  "proxy": ["Cloudflare proxy", "بروكسي Cloudflare", "Proxy Cloudflare"],
+  "reply": ["Reply received", "تم الرد", "Réponse reçue"],
+  "noReply": ["No reply", "لا رد", "Aucune réponse"],
+  "unsupported": ["ICMP unavailable", "ICMP غير متاح", "ICMP indisponible"],
+  "tlsOk": ["Certificate verified", "الشهادة صحيحة", "Certificat vérifié"],
+  "cert": ["Certificate error", "خطأ في الشهادة", "Erreur de certificat"],
+  "tlsFail": ["TLS connection failed", "تعذّر اتصال TLS", "Échec de connexion TLS"],
+  "skipped": [
+    "Direct checks require the A record to match the selected IP.",
+    "يلزم تطابق سجل A مع العنوان المختار للاختبار المباشر.",
+    "L’adresse A doit correspondre à l’IP choisie."
+  ],
+  "proxyInfo": [
+    "DNS normally returns Cloudflare addresses. Direct tests target your origin, which may block direct access.",
+    "يعيد DNS عناوين Cloudflare عادةً. الاختبارات تستهدف الخادم الأصلي وقد يمنع الاتصال المباشر.",
+    "Le DNS renvoie les IP Cloudflare. L’origine peut refuser les tests directs."
+  ],
+  "firewall": [
+    "A firewall or router may block ICMP or access to your own public IP from inside your network.",
+    "قد يمنع الجدار الناري أو الراوتر ICMP أو الوصول لعنوانك العام من الداخل.",
+    "Le pare-feu ou le routeur peut bloquer ICMP ou l’accès interne à votre IP publique."
+  ],
+  "ttl": [
+    "The record matches. Wait for the DNS cache to expire and retry.",
+    "السجل مطابق. انتظر انتهاء التخزين المؤقت لـ DNS ثم أعد الاختبار.",
+    "L’enregistrement correspond. Attendez l’expiration du cache DNS."
+  ],
+  "selectAll": ["Select all", "تحديد الكل", "Tout sélectionner"],
+  "matching": ["Select matches", "تحديد نتائج البحث", "Sélectionner les résultats"],
+  "unselect": ["Deselect matches", "إلغاء تحديد النتائج", "Désélectionner les résultats"],
+  "clear": ["Clear", "مسح التحديد", "Effacer"],
+  "selected": ["Selected", "المحددة", "Sélectionnés"],
+  "addSelected": ["Add domains", "إضافة النطاقات", "Ajouter les domaines"],
+  "batchHint": [
+    "Selected domains will share the source and schedule below. You can edit each one later.",
+    "سيُطبّق المصدر والجدول أدناه على النطاقات المحددة. يمكنك تعديل كل منها لاحقًا.",
+    "La source et le calendrier seront appliqués aux domaines choisis. Chacun restera modifiable."
+  ],
+  "batchAdded": ["Domains added", "النطاقات المضافة", "Domaines ajoutés"],
+  "skippedExisting": ["Already added", "مضافة سابقًا", "Déjà ajoutés"],
+  "conflict": [
+    "CNAME found. Save the domain, then review the conflict on the dashboard.",
+    "يوجد CNAME. احفظ النطاق ثم راجع التعارض من لوحة التحكم.",
+    "CNAME détecté. Enregistrez puis examinez le conflit."
+  ],
+  "fix": ["Review CNAME", "مراجعة CNAME", "Examiner le CNAME"],
+  "impact": [
+    "This replaces the alias with the selected IP. Traffic will stop going to the previous destination.",
+    "سيحل العنوان المختار محل الاسم المستعار وسيتوقف التوجيه إلى الوجهة السابقة.",
+    "L’IP choisie remplacera cet alias et sa destination actuelle."
+  ],
+  "approve": [
+    "I want to replace this CNAME with an A record.",
+    "أوافق على استبدال هذا السجل بسجل A.",
+    "Je confirme le remplacement du CNAME par un A."
+  ],
+  "convert": ["Convert to A", "تحويل إلى A", "Convertir en A"],
+  "converted": ["CNAME converted to A", "تم تحويل CNAME إلى A", "CNAME converti en A"],
+  "managed": [
+    "This alias may be managed by a service such as Cloudflare Tunnel. Use another subdomain or change the service binding first.",
+    "قد يرتبط السجل بخدمة مثل Cloudflare Tunnel. استخدم نطاقًا فرعيًا آخر أو غيّر ارتباط الخدمة أولًا.",
+    "Alias potentiellement géré par un service. Utilisez un autre sous-domaine ou modifiez le service."
+  ],
+  "recheck": [
+    "The record or IP changed. Check the domain again before retrying.",
+    "تغيّر السجل أو العنوان. أعد فحص النطاق قبل المحاولة مجددًا.",
+    "L’enregistrement ou l’IP a changé. Vérifiez à nouveau."
+  ],
+  "retrySoon": [
+    "Check in progress. Retry shortly.",
+    "الفحص جارٍ. حاول بعد لحظات.",
+    "Contrôle en cours. Réessayez bientôt."
+  ],
+  "manual": [
+    "Or enter a single domain or subdomain",
+    "أو أدخل نطاقًا أو نطاقًا فرعيًا واحدًا",
+    "Ou saisir un domaine ou sous-domaine"
+  ],
+  "source": ["IP source", "مصدر عنوان IP", "Source IP"],
+  "external": [
+    "Detect the public IPv4 used for outbound Internet traffic.",
+    "اكتشاف عنوان IPv4 العام لاتصال الإنترنت الصادر.",
+    "Détecter l’IPv4 publique de la connexion sortante."
+  ],
+  "privateWarn": [
+    "This is the container interface, not the router or host. Its IP can change on redeploy. Publishing it in DNS exposes an internal address that may be unreachable outside Docker. Proxied records will be skipped.",
+    "هذه واجهة الحاوية وليست الراوتر أو المضيف. قد يتغيّر عنوانها عند إعادة النشر. نشره في DNS يكشف عنوانًا داخليًا قد لا يعمل خارج Docker. ستُتخطّى السجلات المفعّل عليها البروكسي.",
+    "Interface du conteneur et non du routeur. Son IP peut changer et rester inaccessible hors Docker. Les enregistrements avec proxy seront ignorés."
+  ],
+  "allAffected": [
+    "Replace individual sources for all active domains and sync now.",
+    "استبدال مصادر جميع النطاقات النشطة ومزامنتها الآن.",
+    "Remplacer les sources de tous les domaines actifs et synchroniser."
+  ],
+  "portInfo": [
+    "Change the dashboard port under ports in compose.yaml, then redeploy.",
+    "لتغيير منفذ اللوحة عدّل ports في compose.yaml ثم أعد النشر.",
+    "Modifiez le port sous ports dans compose.yaml puis redéployez."
+  ],
+  "missingInterface": [
+    "Interface unavailable. Choose another IP source.",
+    "الواجهة غير متاحة. اختر مصدر عنوان آخر.",
+    "Interface indisponible. Choisissez une autre source."
+  ],
+  "privateProxy": [
+    "Cannot publish a private address through the proxy. Use a public source.",
+    "لا يمكن نشر عنوان خاص عبر البروكسي. اختر مصدرًا عامًا.",
+    "Adresse privée incompatible avec le proxy. Utilisez une source publique."
+  ],
+  "tlsPort": ["TLS port", "منفذ TLS", "Port TLS"],
+  "autoPublic": ["Automatic · Public IPv4", "تلقائي · عنوان IPv4 العام", "Auto · IPv4 publique"],
+  "fixed": ["Manual IPv4", "عنوان IPv4 يدوي", "IPv4 manuelle"],
+  "follow": ["Follow a domain", "متابعة دومين خارجي", "Suivre un domaine"],
+  "sourceHost": ["Source domain", "الدومين المصدر", "Domaine source"],
+  "fixedHint": [
+    "Use this address until you change it. No automatic public IP lookup is needed.",
+    "سيُستخدم هذا العنوان حتى تغيّره دون الحاجة إلى اكتشاف عنوان الإنترنت العام.",
+    "Cette adresse sera utilisée jusqu’à sa modification, sans recherche d’IP publique."
+  ],
+  "followHint": [
+    "Each check copies the single public IPv4 returned by DNS. Use a trusted DNS-only hostname. A proxy may return its own address.",
+    "في كل فحص يُنسخ عنوان IPv4 العام الوحيد الذي يعيده DNS. استخدم اسمًا موثوقًا دون بروكسي، فقد يُرجع البروكسي عنوانه بدل عنوان الخادم.",
+    "Chaque contrôle copie l’unique IPv4 publique renvoyée par DNS. Utilisez un domaine fiable sans proxy."
+  ],
+  "previewIP": ["Address to publish", "العنوان الذي سيُنشر", "Adresse à publier"],
+  "internalIP": [
+    "Private IP. DNS will expose it, and it may be unreachable from the Internet. Proxied records are skipped.",
+    "عنوان خاص سيظهر في DNS وقد لا يعمل من الإنترنت. تُتخطّى السجلات التي تستخدم بروكسي.",
+    "IP privée publiée dans le DNS. Les enregistrements avec proxy sont ignorés."
+  ],
+  "currentSource": ["Current source", "المصدر الحالي", "Source actuelle"],
+  "invalidIP": [
+    "Enter a valid public or private IPv4 address without a port.",
+    "أدخل عنوان IPv4 عامًا أو خاصًا صالحًا دون منفذ.",
+    "Entrez une IPv4 publique ou privée valide sans port."
+  ],
+  "noAddress": [
+    "No IPv4 found for the source domain. Records were left unchanged.",
+    "لم يُعثر على IPv4 للدومين المصدر. بقيت السجلات دون تغيير.",
+    "Aucune IPv4 trouvée. Les enregistrements restent inchangés."
+  ],
+  "ambiguousIP": [
+    "Multiple IPv4 addresses found. Choose a hostname with one A record.",
+    "أعاد المصدر عدة عناوين IPv4. اختر اسمًا بسجل A واحد.",
+    "Plusieurs IPv4 trouvées. Choisissez un nom avec un seul enregistrement A."
+  ],
+  "notPublic": [
+    "The source must resolve to a public IPv4. Use manual mode for a private IP.",
+    "يجب أن يعيد الدومين عنوان IPv4 عامًا. استخدم الوضع اليدوي لعنوان خاص.",
+    "Le domaine doit fournir une IPv4 publique. Pour une IP privée, utilisez le mode manuel."
+  ],
+  "selfSource": [
+    "The source cannot also be a managed domain. Use a separate hostname.",
+    "لا يمكن أن يكون المصدر ضمن النطاقات المُدارة. استخدم اسمًا مستقلًا.",
+    "Le domaine source ne peut pas être géré ici. Choisissez un autre nom."
+  ],
+  "remoteOnly": [
+    "DNS comparison only. Direct tests are limited to this server’s own addresses.",
+    "تمت مقارنة DNS فقط. الاختبارات المباشرة مخصصة لعناوين هذا السيرفر.",
+    "Comparaison DNS uniquement. Les tests directs sont réservés aux adresses de ce serveur."
+  ],
+  "تعذّر جلب عنوان IPv4 العام. لم يتغيّر السجل": [
+    "Public IP lookup failed. No records changed.",
+    "تعذّر جلب عنوان IPv4 العام. لم تتغير السجلات.",
+    "Échec de détection de l’IP publique. Aucun changement."
+  ],
+  "bulkSource": ["Change source for all", "تغيير مصدر الكل", "Modifier toutes les sources"],
+  "autoHint": [
+    "Automatically detect this server’s public IPv4 at each scheduled check.",
+    "يُكتشف عنوان IPv4 العام لهذا السيرفر تلقائيًا في كل موعد فحص.",
+    "Détecter automatiquement l’IPv4 publique de ce serveur à chaque contrôle."
+  ],
+  "recordKind": ["Target", "نوع الوجهة", "Cible"],
+  "rootMode": ["Domains or full DNS name", "نطاقات أو اسم DNS كامل", "Domaines ou nom DNS complet"],
+  "subMode": ["Subdomain", "نطاق فرعي", "Sous-domaine"],
+  "parent": ["Parent zone", "النطاق الأساسي", "Zone parente"],
+  "existingSub": [
+    "Existing record or new name",
+    "سجل موجود أو اسم جديد",
+    "Enregistrement existant ou nouveau nom"
+  ],
+  "subName": ["Subdomain prefix", "اسم النطاق الفرعي", "Préfixe du sous-domaine"],
+  "createSub": ["Create a new subdomain", "إنشاء نطاق فرعي جديد", "Créer un sous-domaine"],
+  "enterSub": [
+    "Enter a subdomain name without @.",
+    "أدخل اسمًا فرعيًا دون @.",
+    "Indiquez un sous-domaine sans @."
+  ],
+  "subHint": [
+    "Only the full name shown below will be managed. The parent record stays unchanged.",
+    "سيُدار الاسم الكامل أدناه فقط. لن يتغيّر سجل النطاق الأساسي.",
+    "Seul le nom complet ci-dessous sera géré. Le domaine parent reste inchangé."
+  ],
+  "httpsTitle": ["HTTPS only", "HTTPS فقط", "HTTPS uniquement"],
+  "httpsOn": ["Madar redirect enabled", "تحويل مدار مفعّل", "Redirection Madar active"],
+  "httpsOff": ["Madar redirect off", "تحويل مدار غير مفعّل", "Redirection Madar désactivée"],
+  "httpsPending": [
+    "Rule present, setup incomplete",
+    "القاعدة موجودة والإعداد غير مكتمل",
+    "Règle présente, configuration incomplète"
+  ],
+  "httpsDesc": [
+    "Redirect HTTP to HTTPS on this hostname only (307). Keep the path and query string. Other hostnames are unaffected.",
+    "يحوّل HTTP إلى HTTPS لهذا الاسم فقط برمز 307 ويحافظ على المسار ومعاملات الرابط. لا يغيّر النطاقات الأخرى.",
+    "Redirection HTTP vers HTTPS pour ce nom uniquement (307), chemin et paramètres conservés."
+  ],
+  "httpsCert": [
+    "Requires a valid Cloudflare edge certificate. This does not configure encryption to the origin server.",
+    "يتطلب شهادة صالحة لدى Cloudflare لهذا الاسم. لا يغيّر إعداد التشفير بين Cloudflare والخادم الأصلي.",
+    "Un certificat Cloudflare valide est requis. Le chiffrement vers le serveur d’origine reste inchangé."
+  ],
+  "httpsRemoveNote": [
+    "Disabling removes only this Madar rule. The proxy and other redirects stay unchanged.",
+    "إيقاف التحويل يزيل قاعدة مدار هذه فقط. يبقى البروكسي وأي تحويلات أخرى دون تغيير.",
+    "Seule cette règle Madar sera supprimée. Le proxy et les autres redirections restent inchangés."
+  ],
+  "httpsUnavailable": [
+    "A single public, proxy-compatible A record is required. Check DNS first.",
+    "يلزم سجل A واحد بعنوان عام يدعم البروكسي. افحص DNS أولًا.",
+    "Un seul enregistrement A public compatible avec le proxy est requis."
+  ],
+  "proxyConfirm": [
+    "Enable Cloudflare Proxy for this hostname. This can interrupt SSH, mail and other non-web services.",
+    "أوافق على تفعيل Cloudflare Proxy لهذا الاسم. قد يعطّل ذلك SSH والبريد وخدمات أخرى غير الويب.",
+    "Activer le proxy Cloudflare pour ce nom. Cela peut interrompre SSH, le courrier et les services non web."
+  ],
+  "httpsEnable": ["Enable HTTPS only", "تفعيل HTTPS فقط", "Activer HTTPS uniquement"],
+  "httpsDisable": ["Remove redirect", "إلغاء التحويل", "Supprimer la redirection"],
+  "ruleRead": [
+    "Could not confirm the rule. Reopen HTTPS to refresh.",
+    "تعذّر تأكيد حالة القاعدة. افتح HTTPS مجددًا للتحقق.",
+    "Impossible de vérifier la règle. Rouvrez HTTPS."
+  ],
+  "ruleChanged": [
+    "This rule was edited outside Madar. Review it in Cloudflare.",
+    "عُدّلت القاعدة خارج مدار. راجعها في Cloudflare.",
+    "Règle modifiée ailleurs. Vérifiez Cloudflare."
+  ],
+  "ruleDenied": [
+    "Cloudflare denied access to redirect rules. Edit the API token in Cloudflare and grant this permission for the selected zone.",
+    "رفضت Cloudflare الوصول إلى قواعد التحويل. عدّل صلاحيات التوكن في Cloudflare وأضف الصلاحية التالية للنطاق المحدد.",
+    "Cloudflare a refusé l’accès aux redirections. Ajoutez cette autorisation à votre jeton pour la zone sélectionnée."
+  ],
+  "proxyFailed": [
+    "The rule was saved but proxy activation could not be confirmed. Check DNS Edit, then reopen HTTPS.",
+    "حُفظت القاعدة وتعذّر تأكيد تفعيل البروكسي. راجع صلاحية DNS Edit وأعد فتح HTTPS.",
+    "Règle enregistrée. Vérifiez DNS Edit et rouvrez HTTPS pour confirmer le proxy."
+  ],
+  "proxyLost": [
+    "HTTPS needs the proxy. Reopen HTTPS to review.",
+    "يتطلب HTTPS البروكسي. افتح إعداد HTTPS للمراجعة.",
+    "HTTPS nécessite le proxy. Vérifiez le réglage HTTPS."
+  ],
+  "httpsKeep": [
+    "Removing the domain here leaves its Cloudflare redirect active. Disable HTTPS first if you want to remove that rule.",
+    "حذف النطاق من اللوحة يُبقي قاعدة التحويل في Cloudflare. أوقف HTTPS أولًا إذا أردت حذف القاعدة.",
+    "La suppression du domaine conserve la règle Cloudflare. Désactivez HTTPS pour la retirer."
+  ],
+  "switchOn": ["On", "مفعّل", "Activé"],
+  "switchOff": ["Off", "متوقف", "Désactivé"],
+  "accessNeeded": ["Permission needed", "يلزم إذن", "Accès requis"],
+  "verifyStatus": ["Check status", "تحقّق", "Vérifier"],
+  "retryHTTPS": ["Recheck access", "إعادة التحقق", "Revérifier l’accès"],
+  "keepState": [
+    "The redirect status is unconfirmed. Recheck after saving your permission changes, then use the switch.",
+    "حالة التحويل غير مؤكدة. بعد حفظ الصلاحية، اضغط إعادة التحقق ثم استخدم المفتاح.",
+    "État non confirmé. Revérifiez après avoir enregistré les droits, puis utilisez le commutateur."
+  ],
+  "askAccess": ["Request access", "طلب الصلاحيات", "Demander l’accès"],
+  "includeHTTPS": [
+    "Include HTTPS redirects",
+    "تضمين تحويل HTTPS",
+    "Inclure les redirections HTTPS"
+  ],
+  "scopeHelp": [
+    "Choose only the required zones in Cloudflare. Review permissions and approve, then paste the new account token here.",
+    "اختر النطاقات المطلوبة فقط في Cloudflare، وراجع الصلاحيات ووافق، ثم ألصق توكن الحساب الجديد هنا.",
+    "Limitez les zones, confirmez les droits dans Cloudflare et collez le nouveau jeton ici."
+  ],
+  "newRequest": ["Request in Cloudflare", "طلب الصلاحيات من Cloudflare", "Demander à Cloudflare"],
+  "userTokens": ["Edit user tokens", "تعديل توكنات المستخدم", "Jetons utilisateur"],
+  "accountTokens": ["Edit account tokens", "تعديل توكنات الحساب", "Jetons de compte"],
+  "pasteNew": [
+    "New token for this domain only",
+    "توكن جديد لهذا النطاق فقط",
+    "Nouveau jeton pour ce domaine uniquement"
+  ],
+  "readTest": [
+    "Rechecking tests read access only. Write access is checked on the next update.",
+    "إعادة التحقق تفحص القراءة فقط. يظهر إذن الكتابة عند تنفيذ التحديث التالي.",
+    "Le contrôle teste la lecture. L’écriture sera vérifiée lors de la prochaine mise à jour."
+  ],
+  "attach": ["Use token", "استخدام التوكن", "Utiliser"],
+  "bound": [
+    "Token linked to this domain",
+    "تم ربط التوكن بهذا النطاق",
+    "Jeton associé à ce domaine"
+  ],
+  "readOK": ["Read access confirmed", "تم تأكيد صلاحية القراءة", "Lecture confirmée"],
+  "oneSource": [
+    "Apply to this domain only and sync if active",
+    "التطبيق على هذا النطاق فقط ومزامنته إن كان نشطًا",
+    "Appliquer uniquement à ce domaine et synchroniser si actif"
+  ],
+  "proxyOn": ["Cloudflare Proxy enabled", "تم تشغيل البروكسي", "Proxy Cloudflare activé"],
+  "proxyOff": ["Cloudflare Proxy disabled", "تم إيقاف البروكسي", "Proxy Cloudflare désactivé"],
+  "enableProxy": ["Enable proxy", "تفعيل البروكسي", "Activer le proxy"],
+  "disableProxy": ["Disable proxy", "إيقاف البروكسي", "Désactiver le proxy"],
+  "proxyExpose": [
+    "DNS only will expose the origin IP and bypass Cloudflare protection and HTTPS redirects for this hostname. Saved redirect rules will remain.",
+    "سيظهر عنوان الخادم في DNS ولن تطبّق Cloudflare الحماية أو تحويل HTTPS لهذا الاسم. تبقى قواعد التحويل محفوظة.",
+    "L’IP d’origine sera visible. Protection et redirections Cloudflare ne s’appliqueront plus. Les règles resteront enregistrées."
+  ],
+  "proxyA": [
+    "Only a single A record can be switched here. Check the DNS record first.",
+    "يلزم سجل A واحد لتبديل البروكسي هنا. راجع السجل أولًا.",
+    "Un seul enregistrement A est nécessaire."
+  ],
+  "proxyV6": [
+    "A proxied AAAA record also exists. Review it in Cloudflare before switching to DNS only.",
+    "يوجد سجل AAAA مفعّل عليه البروكسي أيضًا. راجعه في Cloudflare قبل إيقاف البروكسي.",
+    "Un AAAA utilise le proxy. Vérifiez-le avant de désactiver le proxy."
+  ],
+  "proxyUnknown": [
+    "Proxy status unconfirmed. Check again.",
+    "لم تتأكد حالة البروكسي. أعد التحقق.",
+    "État du proxy non confirmé. Réessayez."
+  ],
+  "badRuleData": [
+    "Unexpected Cloudflare ruleset response. No rule was overwritten.",
+    "استجابة قواعد Cloudflare غير متوقعة. لم يتم استبدال أي مجموعة قواعد.",
+    "Réponse Cloudflare inattendue. Aucune liste remplacée."
+  ],
+  "ruleNotVisible": [
+    "Cloudflare accepted the change but the redirect is not visible yet. Recheck before retrying.",
+    "قبلت Cloudflare الطلب ولم تظهر القاعدة بعد. تحقّق من الحالة قبل إعادة المحاولة.",
+    "Modification acceptée, règle pas encore visible. Vérifiez à nouveau."
+  ],
+  "ruleStillThere": [
+    "The redirect is still visible after removal. Recheck shortly.",
+    "لا تزال القاعدة ظاهرة بعد طلب الحذف. أعد الفحص بعد قليل.",
+    "La règle est encore visible après suppression. Revérifiez bientôt."
+  ],
+  "webYes": ["Redirects to HTTPS", "يتحوّل إلى HTTPS", "Redirige vers HTTPS"],
+  "webSecureOther": ["HTTPS on another host", "HTTPS على موقع آخر", "HTTPS sur un autre hôte"],
+  "webNo": ["No HTTPS redirect", "لا يتحوّل إلى HTTPS", "Aucune redirection HTTPS"],
+  "webOther": ["Other HTTP destination", "تحويل إلى وجهة HTTP أخرى", "Autre destination HTTP"],
+  "webFail": ["HTTP unreachable", "تعذّر الاتصال عبر HTTP", "HTTP inaccessible"],
+  "webDns": ["No IPv4 response", "لا توجد استجابة IPv4", "Aucune réponse IPv4"],
+  "webPrivate": ["Private IP · skipped", "عنوان خاص · لم يُفحص", "IP privée · ignorée"],
+  "webLoop": [
+    "Redirect loop or limit",
+    "تكرار أو كثرة التحويلات",
+    "Boucle ou limite de redirections"
+  ],
+  "webInvalid": ["Invalid redirect", "تحويل غير صالح", "Redirection incorrecte"],
+  "webError": ["HTTP error", "خطأ HTTP", "Erreur HTTP"],
+  "connectHint": [
+    "Connect Cloudflare to choose the domains you want to update.",
+    "اربط حساب Cloudflare لاختيار النطاقات التي تريد تحديثها.",
+    "Connectez Cloudflare pour choisir les domaines à mettre à jour."
+  ],
+  "connectKey": [
+    "Verify and choose domains",
+    "تحقّق واختر النطاقات",
+    "Vérifier et choisir les domaines"
+  ],
+  "needKey": ["Need an API token?", "ليس لديك توكن؟", "Besoin d’un jeton API ?"],
+  "firstSteps": [
+    "Open the Cloudflare template with all permissions Madar needs for DNS, Proxy and HTTPS.",
+    "افتح نموذج Cloudflare المجهّز بجميع الصلاحيات اللازمة لإدارة DNS والبروكسي وتحويل HTTPS في مدار.",
+    "Ouvrez le modèle Cloudflare avec les droits nécessaires à Madar pour DNS, proxy et HTTPS."
+  ],
+  "fullKey": [
+    "Create token in Cloudflare",
+    "إنشاء توكن في Cloudflare",
+    "Créer un jeton dans Cloudflare"
+  ],
+  "finishKey": [
+    "Select your account and only the zones you want to manage. Confirm the three permissions, create the token, then paste it here.",
+    "اختر حسابك والنطاقات التي تريد إدارتها فقط. راجع الصلاحيات الثلاث، ثم أنشئ التوكن وانسخه إلى الحقل هنا.",
+    "Sélectionnez le compte et les zones à gérer. Confirmez les trois droits, créez le jeton et collez-le ici."
+  ],
+  "httpNote": [
+    "HTTP checks run from this server every 5 minutes. Results reflect the redirect response, not certificate validity.",
+    "يُفحص HTTP من هذا السيرفر كل 5 دقائق. النتيجة تخص استجابة التحويل ولا تؤكد صلاحية الشهادة.",
+    "Contrôle HTTP depuis ce serveur toutes les 5 minutes. La redirection ne confirme pas la validité du certificat."
+  ],
+  "sslExpired": ["Expired", "منتهية", "Expiré"],
+  "sslValid": ["Valid", "صالحة", "Valide"],
+  "sslSoon": ["Expires soon", "تقترب من الانتهاء", "Expire bientôt"],
+  "sslUrgent": ["Expires within 7 days", "تنتهي خلال 7 أيام", "Expire sous 7 jours"],
+  "sslToday": ["Less than 24 hours", "أقل من 24 ساعة", "Moins de 24 h"],
+  "sslEnd": ["Expiry", "تاريخ الانتهاء", "Expiration"],
+  "sslTrust": ["Untrusted certificate chain", "سلسلة الشهادة غير موثوقة", "Chaîne non fiable"],
+  "sslSelf": ["Self-signed certificate", "شهادة موقّعة ذاتيًا", "Certificat autosigné"],
+  "sslMismatch": ["Hostname mismatch", "الشهادة لا تطابق النطاق", "Nom de domaine incorrect"],
+  "sslFuture": ["Not yet valid", "لم تبدأ صلاحية الشهادة", "Pas encore valide"],
+  "sslUnknown": ["Cannot read certificate", "تعذّرت قراءة الشهادة", "Certificat illisible"],
+  "sslChainExpired": [
+    "Expired certificate in chain",
+    "شهادة منتهية في سلسلة الثقة",
+    "Chaîne de certificats expirée"
+  ],
+  "sslPrivate": ["Private IP · skipped", "عنوان خاص · لم يُفحص", "IP privée · non testé"],
+  "sslDns": ["No IPv4 address", "تعذّر الحصول على IPv4", "Adresse IPv4 introuvable"],
+  "sslTimeout": ["TLS timed out", "انتهت مهلة اتصال TLS", "Délai TLS dépassé"],
+  "sslUnreachable": [
+    "TLS unavailable on port 443",
+    "تعذّر اتصال TLS على المنفذ 443",
+    "TLS indisponible sur le port 443"
+  ],
+  "sslRestored": [
+    "SSL certificate valid again",
+    "عادت شهادة SSL صالحة",
+    "Certificat SSL de nouveau valide"
+  ],
+  "sslAlerts": ["SSL alerts", "تنبيهات SSL", "Alertes SSL"],
+  "sslNotify": ["Enable browser alerts", "تفعيل إشعارات المتصفح", "Activer les notifications"],
+  "sslStop": ["Disable browser alerts", "إيقاف إشعارات المتصفح", "Désactiver les notifications"],
+  "sslHelp": [
+    "Public certificate checked hourly on port 443. Warnings start at 30 days. Browser alerts require an open, signed-in tab.",
+    "تُفحص الشهادة العامة كل ساعة على المنفذ 443. يبدأ التنبيه قبل 30 يومًا. لإشعارات المتصفح أبقِ اللوحة مفتوحة وسجّل الدخول.",
+    "Contrôle horaire sur le port 443. Alerte à 30 jours. Les notifications exigent un onglet ouvert avec session active."
+  ],
+  "sslLocal": [
+    "Browser alerts need HTTPS or localhost and browser support.",
+    "إشعارات المتصفح تحتاج HTTPS أو localhost ومتصفحًا يدعمها.",
+    "Utilisez HTTPS ou localhost et un navigateur compatible."
+  ],
+  "sslDenied": [
+    "Allow notifications in the browser’s site settings.",
+    "اسمح بالإشعارات من إعدادات الموقع في المتصفح.",
+    "Autorisez les notifications dans votre navigateur."
+  ],
+  "sslEnabled": ["Browser alerts enabled", "تم تفعيل إشعارات المتصفح", "Notifications activées"],
+  "tg": ["Telegram", "تيليجرام", "Telegram"],
+  "tgTest": [
+    "Test message received. Notifications work.",
+    "رسالة تجريبية للتأكد من وصول التنبيهات.",
+    "Test de réception des alertes."
+  ],
+  "tgAlert": ["Alert", "تنبيه", "Alerte"],
+  "tgBack": ["Recovered", "عاد للعمل", "Rétabli"],
+  "tgWas": ["Resolved issue", "المشكلة التي حُلّت", "Problème résolu"],
+  "tgSoon": ["Certificate expires soon", "اقترب انتهاء الشهادة", "Expiration proche"],
+  "tgDays": ["days left", "يوم متبقٍ", "jours restants"],
+  "tgDown": ["HTTPS connection failed", "فشل الاتصال عبر HTTPS", "Connexion HTTPS impossible"],
+  "tgRedirect": [
+    "Expected HTTPS redirect missing",
+    "التحويل المطلوب إلى HTTPS لا يعمل",
+    "Redirection HTTPS attendue absente"
+  ],
+  "tgToken": [
+    "Check your Telegram bot token.",
+    "تحقق من توكن بوت تيليجرام.",
+    "Vérifiez le jeton du bot Telegram."
+  ],
+  "tgChat": [
+    "Check Chat ID and start the bot first.",
+    "تحقق من رقم المحادثة وابدأ محادثة مع البوت أولًا.",
+    "Vérifiez le Chat ID et démarrez le bot."
+  ],
+  "tgBlocked": [
+    "Unblock the bot or allow it to post.",
+    "ألغِ حظر البوت أو اسمح له بالنشر.",
+    "Débloquez le bot ou autorisez la publication."
+  ],
+  "tgWebhook": [
+    "Bot already in use. Enter Chat ID manually.",
+    "البوت مستخدم بالفعل. أدخل رقم المحادثة يدويًا.",
+    "Bot déjà utilisé. Saisissez le Chat ID."
+  ],
+  "tgLimit": [
+    "Telegram rate limit. Try again later.",
+    "تجاوزت حد الإرسال. حاول لاحقًا.",
+    "Limite Telegram atteinte. Réessayez plus tard."
+  ],
+  "tgNet": ["Cannot reach Telegram.", "تعذّر الوصول إلى تيليجرام.", "Telegram inaccessible."],
+  "tgPair": [
+    "Send the command below to your bot in private, then try again within 15 minutes.",
+    "أرسل الأمر أدناه للبوت في محادثة خاصة وأعد المحاولة خلال 15 دقيقة.",
+    "Envoyez la commande ci-dessous en privé au bot et réessayez sous 15 minutes."
+  ],
+  "tgIntro": [
+    "Get alerts and recovery messages for DDNS, HTTP, HTTPS and SSL even with the dashboard closed. Certificate warnings at 30 and 7 days.",
+    "تصلك تنبيهات الأعطال والتعافي لـ DDNS وHTTP وHTTPS والشهادات حتى واللوحة مغلقة. تنبيه قبل انتهاء الشهادة بـ 30 يومًا ثم 7 أيام.",
+    "Alertes et rétablissements DDNS, HTTP, HTTPS et SSL même si la page est fermée. Rappels à 30 et 7 jours."
+  ],
+  "tgCreate": [
+    "Create a dedicated bot with /newbot in",
+    "أنشئ بوتًا خاصًا عبر الأمر ‎/newbot‎ لدى",
+    "Créez un bot dédié via /newbot chez"
+  ],
+  "tgKeep": [
+    "Leave blank to keep the saved token",
+    "اتركه فارغًا للاحتفاظ بالتوكن المحفوظ",
+    "Laisser vide pour conserver le jeton"
+  ],
+  "tgLink": [
+    "For automatic pairing leave Chat ID blank and send this command privately to your new bot. For groups or shared bots enter Chat ID manually.",
+    "للربط التلقائي اترك رقم المحادثة فارغًا وأرسل هذا الأمر للبوت الجديد على الخاص. للمجموعات أو البوتات المشتركة أدخل رقم المحادثة يدويًا.",
+    "Pour associer un nouveau bot, laissez Chat ID vide et envoyez cette commande en privé. Pour les groupes ou bots partagés, indiquez le Chat ID."
+  ],
+  "tgSave": ["Test & enable", "اختبار وتفعيل", "Tester et activer"],
+  "tgOff": ["Disconnect", "إلغاء الربط", "Déconnecter"],
+  "tgConfirm": [
+    "Delete Telegram settings and pending alerts?",
+    "حذف إعدادات تيليجرام والتنبيهات المعلّقة؟",
+    "Supprimer les réglages et les alertes en attente ?"
+  ],
+  "tgSent": ["Last sent", "آخر إرسال", "Dernier envoi"],
+  "tgQueue": ["Queued", "قيد الإرسال", "En attente"],
+  "tgOn": ["Telegram enabled", "تيليجرام مفعّل", "Telegram activé"],
+  "tgLang": ["Message language", "لغة الرسائل", "Langue des messages"],
+  "tgThis": [
+    "Enable alerts for this domain",
+    "تفعيل التنبيهات لهذا الدومين",
+    "Activer les alertes pour ce domaine"
+  ],
+  "tgDNS": ["DDNS update errors", "أخطاء تحديث DNS", "Échecs de mise à jour DDNS"],
+  "tgCert": [
+    "SSL expiry and certificate errors",
+    "قرب انتهاء شهادة SSL وأخطاؤها",
+    "Expiration et erreurs SSL"
+  ],
+  "tgHTTP": ["HTTP errors and redirects", "أعطال HTTP والتحويلات", "Erreurs HTTP et redirections"],
+  "tgHTTPS": ["HTTPS outages", "أعطال HTTPS", "Pannes HTTPS"],
+  "tgRecovery": [
+    "Recovery for selected alerts",
+    "عودة الخدمة للتنبيهات المحددة",
+    "Rétablissement des services sélectionnés"
+  ],
+  "tgIP": ["IP address changed", "تغيّر عنوان IP", "Changement d’adresse IP"],
+  "tgOld": ["Previous IP", "العنوان القديم", "Ancienne IP"],
+  "tgNew": ["New IP", "العنوان الجديد", "Nouvelle IP"],
+  "tgHint": [
+    "IP alerts include the previous and new A record addresses, even with Cloudflare Proxy enabled. Turning off a type clears its queued messages.",
+    "يتضمن تنبيه IP العنوان القديم والجديد لسجل A حتى عند تشغيل بروكسي Cloudflare. إيقاف نوع تنبيه يحذف رسائله المعلّقة.",
+    "Les alertes IP indiquent les deux adresses de l’enregistrement A même avec le proxy Cloudflare. Désactiver une catégorie efface ses messages en attente."
+  ],
+  "tgPick": [
+    "Select at least one alert type.",
+    "اختر نوع تنبيه واحدًا على الأقل.",
+    "Choisissez au moins un type d’alerte."
+  ],
+  "tgSetup": ["Connect", "ربط", "Connecter"],
+  "bulkTG": ["Bulk Telegram alerts", "تنبيهات تيليجرام الجماعية", "Alertes Telegram groupées"],
+  "tgSelected": [
+    "Enable alerts for selected domains",
+    "تفعيل التنبيهات للدومينات المحددة",
+    "Activer les alertes des domaines sélectionnés"
+  ],
+  "tgSearch": ["Search domains", "ابحث عن دومين", "Rechercher un domaine"],
+  "tgApply": ["Apply to selection", "تطبيق على المحدد", "Appliquer à la sélection"],
+  "tgOverwrite": [
+    "Saving replaces alert types for all selected domains, including hidden results. You can edit each later.",
+    "سيُستبدل اختيار التنبيهات لكل الدومينات المحددة بما فيها المخفية بالبحث. يمكنك تعديل كل دومين لاحقًا.",
+    "Les types choisis remplacent ceux de toute la sélection, même masquée. Chaque domaine reste modifiable."
+  ],
+  "tgMute": [
+    "Mute the selection and clear queued alerts. Each domain keeps its choices.",
+    "إيقاف تنبيهات المحدد وحذف رسائله المعلّقة مع حفظ خيارات كل دومين.",
+    "Coupe les alertes et vide la file de la sélection sans modifier les types."
+  ],
+  "tgStale": [
+    "Domains changed. Reopen the selection and try again.",
+    "تغيّرت بيانات الدومينات. أغلق النافذة وافتحها مجددًا.",
+    "Les domaines ont changé. Rouvrez la sélection."
+  ],
+  "npManage": ["Manage SSL", "إدارة الشهادة", "Gérer SSL"],
+  "npHint": [
+    "Sign in to Nginx Proxy Manager. Use HTTPS or a trusted network. Madar keeps the session for ten minutes and does not save your password.",
+    "سجّل الدخول إلى مدير Nginx عبر HTTPS أو شبكة موثوقة. يحتفظ مدار بالجلسة عشر دقائق دون حفظ كلمة المرور.",
+    "Connectez-vous à Nginx Proxy Manager via HTTPS ou sur un réseau fiable. Session de dix minutes sans stockage du mot de passe."
+  ],
+  "npLocal": [
+    "Configure NPM_URL and MADAR_ORIGIN in Compose. Open Madar at that exact address.",
+    "اضبط NPM_URL وMADAR_ORIGIN في Compose ثم افتح اللوحة بالعنوان المحدد.",
+    "Configurez NPM_URL et MADAR_ORIGIN dans Compose, puis utilisez cette adresse."
+  ],
+  "npOTP": ["2FA code if enabled", "رمز التحقق الثنائي إن كان مفعّلًا", "Code 2FA si activé"],
+  "npAuto": [
+    "Nginx Proxy Manager renews Let’s Encrypt certificates automatically within 30 days of expiry.",
+    "يجدّد مدير Nginx شهادات Let’s Encrypt تلقائيًا عند تبقّي أقل من 30 يومًا.",
+    "Renouvellement automatique par Nginx Proxy Manager à moins de 30 jours."
+  ],
+  "npManual": [
+    "Manage custom or multi-domain assignments in Nginx Proxy Manager.",
+    "استخدم مدير Nginx لإسناد شهادة مخصصة أو ربط عدة أسماء.",
+    "Gérez les affectations personnalisées ou multiples dans Nginx Proxy Manager."
+  ],
+  "npShared": [
+    "Renewal affects all hosts using this certificate. Repeated requests can hit issuance limits.",
+    "التجديد يشمل كل المواقع التي تستخدم هذه الشهادة. تكرار الطلب قد يستهلك حد الإصدار.",
+    "Tous les hôtes utilisant ce certificat sont concernés. Évitez les demandes répétées."
+  ],
+  "npHttp": [
+    "Public port 80 must reach this proxy. Issuance can briefly interrupt service and publishes the hostname in certificate logs.",
+    "يجب أن يصل المنفذ العام 80 إلى هذا البروكسي. قد ينقطع الموقع لحظيًا ويظهر الاسم في سجلات الشهادات العامة.",
+    "Le port public 80 doit atteindre ce proxy. Interruption possible et publication du nom dans les journaux."
+  ],
+  "npTerms": [
+    "I agree to the subscriber agreement of",
+    "أوافق على اتفاقية المشترك لدى",
+    "J’accepte le contrat de"
+  ],
+  "npConfirm": [
+    "Confirm this certificate operation",
+    "أؤكد تنفيذ العملية على الشهادة",
+    "Confirmer cette opération"
+  ],
+  "npissue": ["Issue and attach", "إصدار الشهادة وربطها", "Émettre et associer"],
+  "npattach": ["Use existing certificate", "ربط شهادة موجودة", "Associer le certificat existant"],
+  "nprenew": ["Renew now", "تجديد الآن", "Renouveler"],
+  "npDone": [
+    "Manager updated. Check the served certificate date after reload. Cloudflare may show its own certificate.",
+    "تم التحديث في مدير Nginx. راجع تاريخ الشهادة المعروضة بعد إعادة التحميل. قد يعرض Cloudflare شهادته الخاصة.",
+    "Mise à jour effectuée. Vérifiez la date après rechargement. Cloudflare peut présenter son propre certificat."
+  ],
+  "npAgain": ["Reconnect", "إعادة الاتصال", "Reconnecter"],
+  "npDisconnect": ["Disconnect manager", "فصل جلسة المدير", "Déconnecter"],
+  "npWait": ["Another request is running.", "طلب آخر قيد التنفيذ.", "Une demande est en cours."],
+  "npNet": [
+    "Connection interrupted. Check the manager before retrying.",
+    "انقطع الاتصال. افحص مدير Nginx قبل إعادة المحاولة.",
+    "Connexion interrompue. Vérifiez le gestionnaire avant de réessayer."
+  ],
+  "npLogin": [
+    "Check login and 2FA.",
+    "تحقق من بيانات الدخول والتحقق الثنائي.",
+    "Vérifiez la connexion et le code."
+  ],
+  "npPermission": [
+    "Check proxy host and certificate permissions.",
+    "تحقق من صلاحيات المواقع والشهادات.",
+    "Vérifiez les droits sur les hôtes et certificats."
+  ],
+  "npFail": [
+    "Request failed. Check the Nginx Proxy Manager logs before retrying.",
+    "فشل الطلب. افحص سجلات مدير Nginx قبل التكرار.",
+    "Échec. Consultez le journal Nginx avant de réessayer."
+  ],
+  "npMissing": [
+    "One enabled proxy host with this exact name is required.",
+    "يلزم وجود موقع Proxy Host واحد مفعّل بالاسم نفسه.",
+    "Un seul Proxy Host actif portant ce nom est requis."
+  ],
+  "npStale": [
+    "Settings changed. Check certificates before retrying.",
+    "تغيّرت الإعدادات. افحص الشهادات قبل إعادة المحاولة.",
+    "Réglages modifiés. Vérifiez les certificats."
+  ],
+  "npVerify": [
+    "New expiry not confirmed. Check Nginx Proxy Manager.",
+    "لم يتأكد تاريخ الانتهاء الجديد. راجع مدير Nginx.",
+    "Expiration non confirmée. Vérifiez le gestionnaire."
+  ]
+}
