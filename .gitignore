@@ -1,0 +1,21 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.db*
+*.sqlite*
+*.log
+data/
+private/
+backups/
+*.zip
+*.tar*
+node_modules/
+dist/
+.DS_Store
+Thumbs.db

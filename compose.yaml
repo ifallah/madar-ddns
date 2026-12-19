@@ -1,0 +1,28 @@
+# Copyright (C) 2026 Madar DDNS Contributors
+# SPDX-License-Identifier: GPL-3.0-only
+# Start with docker compose up -d
+services:
+  ddns:
+    image: node:24-alpine
+    restart: unless-stopped
+    init: true
+    read_only: true
+    ports:
+      - "${MADAR_BIND:-127.0.0.1}:${MADAR_PORT:-18080}:8080"
+    environment:
+      # Optional. Set both origins to enable Nginx Proxy Manager.
+      NPM_URL: "${NPM_URL:-}"
+      MADAR_ORIGIN: "${MADAR_ORIGIN:-}"
+    security_opt:
+      - "no-new-privileges:true"
+    cap_drop: [ALL]
+    cap_add: [CHOWN, SETUID, SETGID, DAC_OVERRIDE, NET_RAW]
+    volumes:
+      - madar_data:/data
+      - ./src:/opt/madar/src:ro
+      - ./LICENSE:/opt/madar/LICENSE:ro
+    entrypoint: ["/usr/local/bin/node"]
+    command: ["/opt/madar/src/server.cjs"]
+
+volumes:
+  madar_data: {}
